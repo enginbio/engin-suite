@@ -1,8 +1,11 @@
 # Install
 
 ```{note}
-**Engin is on PyPI as of 0.1.1.** Each stage ships a console script, and
-installing any one pulls its siblings, so a single line gives you all three:
+**Engin is on PyPI as of 0.1.1.** Each stage ships a console script. No stage
+package depends on another stage, so installing one does *not* pull the others
+([#485](https://github.com/enginbio/engin-suite/issues/485)); what every stage
+shares is `engin-core`, which ships `engin-process`. So naming the two stage
+packages gives you all three scripts:
 
     pip install "engin-host[cli]" "engin-pathway[cli]"
 
